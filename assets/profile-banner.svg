@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 260" role="img" aria-labelledby="title desc">
+<title id="title">Onkar Nagargoje — Cybersecurity and Security Operations</title>
+<desc id="desc">Dark navy and teal professional banner with a shield and network diagram.</desc>
+<defs>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b1424"/><stop offset="100%" stop-color="#102d3b"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#5eead4"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#8cb3c6" stroke-opacity=".07" stroke-width="1"/></pattern>
+</defs>
+<rect x="1" y="1" width="1118" height="258" rx="22" fill="url(#background)" stroke="#29495a" stroke-width="2"/>
+<rect x="1" y="1" width="1118" height="258" rx="22" fill="url(#grid)"/>
+<path d="M50 55H104" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+<text x="50" y="102" fill="#9fefd9" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="3">CYBERSECURITY / BLUE TEAM</text>
+<text x="47" y="157" fill="#f3f8fb" font-family="Arial,Helvetica,sans-serif" font-size="51" font-weight="700">Onkar Nagargoje</text>
+<text x="50" y="190" fill="#b5cad7" font-family="Arial,Helvetica,sans-serif" font-size="20">Security Operations  ·  Digital Forensics  ·  Secure Software</text>
+<text x="50" y="222" fill="#a0c6cf" font-family="Arial,Helvetica,sans-serif" font-size="15">Computer Science &amp; Engineering  |  Class of 2027</text>
+<g transform="translate(885 130)">
+  <circle r="94" fill="none" stroke="#5eead4" stroke-opacity=".15"/>
+  <circle r="74" fill="none" stroke="#5eead4" stroke-opacity=".22" stroke-dasharray="3 7"/>
+  <path d="M0 -61L52 -42V5C52 39 25 62 0 76C-25 62 -52 39 -52 5V-42Z" fill="#153b49" stroke="url(#accent)" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M-22 3 L-5 20 L26 -17" fill="none" stroke="#80f0d5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="none" stroke="#59bfc5" stroke-opacity=".60" stroke-width="1.5"><path d="M-67 -47H-114L-139 -72H-169"/><path d="M67 -47H108L129 -68H160"/><path d="M-74 38H-121L-140 57H-171"/><path d="M74 38H118L138 58H161"/></g>
+  <g fill="#6ee7d8"><circle cx="-169" cy="-72" r="4"/><circle cx="160" cy="-68" r="4"/><circle cx="-171" cy="57" r="4"/><circle cx="161" cy="58" r="4"/></g>
+</g>
+</svg>
