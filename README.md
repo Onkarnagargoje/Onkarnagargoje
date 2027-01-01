@@ -56,6 +56,10 @@ Security-minded applications, AI systems and software engineering projects.
 
 [Explore all repositories](https://github.com/Onkarnagargoje?tab=repositories)
 
+## SOC practice labs
+
+- [**Authentication Log Triage**](./labs/auth-log-triage/) — AI-assisted defensive detection exercise using synthetic authentication events, a Python sliding-window detector, six unit tests and a triage checklist.
+
 ## Currently developing my expertise
 
 - Practicing SIEM monitoring and network traffic investigation using Wazuh, Splunk and Wireshark.
